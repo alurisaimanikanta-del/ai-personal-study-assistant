@@ -22,3 +22,4 @@ faiss-cpu
 pypdf
 python-dotenv
 openai
+google-genai
