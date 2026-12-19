@@ -1,0 +1,16 @@
+# Environment variables and API keys
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database and user data
+data/
+*.db
+
+# macOS
+.DS_Store
